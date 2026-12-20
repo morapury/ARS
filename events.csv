@@ -1,0 +1,4 @@
+event_id,date,study,claim,depends_on,kind,assessment,evidence,next
+E0001,2026-12-21,ARS-001,H1,,问题登记,限定两条输入且不能预知后缀,studies/ARS-001/README.md,列出全部第三步选择
+E0002,2026-12-21,ARS-001,H1,E0001,手工反例,两条输入无法同时保证最优且待独立复核,evidence/ARS-001/cases.csv,检查后续是否还有逃逸路径
+E0003,2026-12-21,ARS-001,H2,E0002,条件推导,两点分布下优势随概率反转且待独立复核,studies/ARS-001/README.md,独立复核期望值和信息边界

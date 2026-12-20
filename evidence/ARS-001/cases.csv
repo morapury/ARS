@@ -1,0 +1,5 @@
+case,items,chosen_free_before_item3,free_after_item3,free_after_item4,free_after_item5,bins,offline_min,source
+A,60|50|20|50|20,40,20|50,20|0,0|0,2,2,manual
+A,60|50|20|50|20,50,40|30,40|30|50,40|10|50,3,2,manual
+B,60|50|20|30|40,40,20|50,20|20,20|20|60,3,2,manual
+B,60|50|20|30|40,50,40|30,40|0,0|0,2,2,manual

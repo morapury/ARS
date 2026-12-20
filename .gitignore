@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+private/
+scratch/
+runs/
+*.key
+*.pem
+*.bundle
+*.zip
+.DS_Store
+__pycache__/
+.venv/
