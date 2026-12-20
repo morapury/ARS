@@ -46,4 +46,4 @@
 
 研究材料的读写范围、可公开性、成本和停止权由课题负责人决定。研究结果应能移交给其他人或工具，复核所需的输入、推导、观测和不确定性不能只存在于聊天里。
 
-[填写第一轮研究记录](templates/round.md) · [返回项目首页](README.md)
+[自我改进的验证机制](design/evolution.md) · [填写方法对照记录](templates/comparison.md) · [填写第一轮研究记录](templates/round.md) · [返回项目首页](README.md)
